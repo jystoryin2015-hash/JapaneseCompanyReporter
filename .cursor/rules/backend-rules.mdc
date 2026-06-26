@@ -1,0 +1,34 @@
+---
+description: "# Backend Rules
+
+- Python 3.13
+- FastAPI
+- Async only
+- Pydantic v2
+- SQLAlchemy 2.x
+- LangGraph
+- Strict typing
+- Ruff formatting
+- Small reusable functions
+- Production-ready code
+- Never duplicate logic
+- Never rewrite unrelated files"
+alwaysApply: true
+---
+
+# Backend Rules
+
+# Backend Rules
+
+- Python 3.13
+- FastAPI
+- Async only
+- Pydantic v2
+- SQLAlchemy 2.x
+- LangGraph
+- Strict typing
+- Ruff formatting
+- Small reusable functions
+- Production-ready code
+- Never duplicate logic
+- Never rewrite unrelated files

@@ -1,0 +1,331 @@
+{
+  "sony": {
+    "slug": "sony",
+    "companyName": "Sony Group Corporation",
+    "companyNameJa": "ソニーグループ株式会社",
+    "generatedAt": "2026-06-27",
+    "score": 84,
+    "foreignerFriendliness": 4,
+    "blackCompanyRisk": "low",
+    "executiveSummary": "Sony Group Corporation은 엔터테인먼트, 게임, 전자, 금융 서비스를 아우르는 글로벌 기술 기업입니다. PlayStation, 영화·음악 콘텐츠, 이미지 센서 등 다양한 사업 포트폴리오를 보유하고 있으며, 외국인 엔지니어 채용에 적극적입니다. 일본 내 대기업으로서 안정적인 재무 구조와 글로벌 커리어 기회를 제공합니다.",
+    "company": {
+      "founded": "1946년",
+      "headquarters": "도쿄 미나토구",
+      "employees": "약 113,000명",
+      "industry": "전자 / 엔터테인먼트 / 게임",
+      "description": "Sony는 세계적인 기술·엔터테인먼트 기업으로, PlayStation, α 카메라, 영화·음악 콘텐츠, 반도체 이미지 센서 등 다양한 분야에서 글로벌 리더십을 유지하고 있습니다. R&D 투자 비중이 높으며, AI·로봇·XR 등 미래 기술에도 적극 투자 중입니다.",
+      "website": "https://www.sony.com"
+    },
+    "finance": {
+      "currency": "JPY (억 엔)",
+      "data": [
+        { "year": "2021", "revenue": 89994, "operatingProfit": 9719 },
+        { "year": "2022", "revenue": 109754, "operatingProfit": 12023 },
+        { "year": "2023", "revenue": 115525, "operatingProfit": 12088 },
+        { "year": "2024", "revenue": 130208, "operatingProfit": 13338 },
+        { "year": "2025", "revenue": 125000, "operatingProfit": 12800 }
+      ],
+      "summary": "최근 5년간 매출은 꾸준히 성장했으며, 게임·엔터테인먼ment 부문이 성장을 견인했습니다. 영업이익률은 약 10% 수준을 유지하며 안정적인 수익 구조를 보입니다."
+    },
+    "culture": {
+      "positive": [
+        "글로벌 프로젝트 참여 기회가 풍부함",
+        "R&D 및 혁신 문화가 강함",
+        "워라밸이 일본 대기업 평균 이상",
+        "다양한 사업부 간 이동 가능"
+      ],
+      "negative": [
+        "대기업 특유의 의사결정 속도가 느림",
+        "일부 부서에서 일본어 의사소통 필수",
+        "수직적 조직 문화 잔존"
+      ],
+      "aiSummary": "Sony는 글로벌 지향적이면서도 일본 전통 대기업의 안정성을 겸비한 문화를 가지고 있습니다. 외국인 직원 비율이 높은 IT·게임 부서와 비교적 보수적인 제조 부서 간 문화 차이가 존재합니다."
+    },
+    "hiring": {
+      "techStack": ["React", "TypeScript", "Python", "AWS", "Unity", "C++", "Kubernetes"],
+      "benefits": [
+        "주택 수당 및 이사 지원",
+        "자녀 학비 지원",
+        "재택근무 (부서별 상이)",
+        "PlayStation 및 Sony 제품 할인",
+        "해외 연수 프로그램"
+      ],
+      "foreignHiring": true,
+      "averageSalary": "연 650만~950만 엔 (엔지니어 기준)"
+    },
+    "news": [
+      {
+        "id": "1",
+        "date": "2026-06-20",
+        "title": "Sony, AI 기반 콘텐츠 생성 플랫폼 발표",
+        "summary": "Sony는 엔터테인먼ment 부문에 AI 기반 콘텐츠 생성 플랫폼을 도입하여 크리에이터 생태계를 확장한다고 발표했습니다."
+      },
+      {
+        "id": "2",
+        "date": "2026-06-12",
+        "title": "PlayStation 5 누적 판매량 7,000만 대 돌파",
+        "summary": "Sony Interactive Entertainment는 PS5 글로벌 누적 판매량이 7,000만 대를 돌파했다고 발표했습니다."
+      },
+      {
+        "id": "3",
+        "date": "2026-06-05",
+        "title": "Sony Semiconductor, 차량용 센서 시장 공략 강화",
+        "summary": "Sony는 자동차용 CMOS 이미지 센서 사업을 확대하며 2030년까지 시장 점유율 1위를 목표로 한다고 밝혔습니다."
+      }
+    ],
+    "swot": {
+      "strength": [
+        "강력한 브랜드 파워와 글로벌 인지도",
+        "PlayStation을 통한 게임 시장 지배력",
+        "이미지 센서 시장 1위 기술력",
+        "엔터테인먼트 IP 포트폴리오"
+      ],
+      "weakness": [
+        "TV 사업부 수익성 저하",
+        "스마트폰 시장 철수로 인한 모바일 공백",
+        "대기업 특유의 느린 의사결정"
+      ],
+      "opportunity": [
+        "AI·XR 기술 융합 콘텐츠 시장",
+        "자동차용 센서 시장 성장",
+        "구독 기반 서비스 확대"
+      ],
+      "threat": [
+        "Microsoft·Nintendo 게임 시장 경쟁",
+        "반도체 공급망 불확실성",
+        "엔화 변동성"
+      ]
+    },
+    "recommendation": {
+      "aiOpinion": "Sony는 외국인 IT·게임 엔지니어에게 매우 매력적인 선택지입니다. 글로벌 프로젝트 참여 기회, 안정적인 재무, 경쟁력 있는 연봉을 제공합니다. 일본어 능력이 중급 이상이면 더 넓은 부서 선택이 가능합니다.",
+      "recommended": true,
+      "strategy": [
+        "게임(SIE) 또는 AI/로봇 부서를 우선 타겟으로 지원",
+        "LinkedIn 및 Wantedly에서 Sony 채용 담당자와 네트워킹",
+        "포트폴리오에 글로벌 협업 경험 강조",
+        "일본어 JLPT N2 이상 취득 권장",
+        "기술 면접 전 PlayStation 개발 문화 및 최신 제품 리서치"
+      ]
+    }
+  },
+  "mercari": {
+    "slug": "mercari",
+    "companyName": "Mercari, Inc.",
+    "companyNameJa": "株式会社メルカリ",
+    "generatedAt": "2026-06-27",
+    "score": 91,
+    "foreignerFriendliness": 5,
+    "blackCompanyRisk": "low",
+    "executiveSummary": "Mercari는 일본 최대 C2C 마켓플레이스 기업으로, 영어를 공용어로 사용하는 글로벌 스타트업 문화를 갖추고 있습니다. 외국인 엔지니어 비율이 높고, 원격 근무와 유연한 근무 환경을 제공합니다. 성장 단계 기업으로서 빠른 커리어 성장 기회가 있습니다.",
+    "company": {
+      "founded": "2013년",
+      "headquarters": "도쿄 미나토구",
+      "employees": "약 2,500명",
+      "industry": "IT / E-Commerce / Fintech",
+      "description": "Mercari는 '모두의 마켓'이라는 비전 아래 일본을 대표하는 C2C 플랫폼을 운영합니다. Mercari, Mercari Shops, Merpay 등 다양한 서비스를 통해 일본의 중고 거래 및 결제 생태계를 선도하고 있습니다.",
+      "website": "https://about.mercari.com"
+    },
+    "finance": {
+      "currency": "JPY (억 엔)",
+      "data": [
+        { "year": "2021", "revenue": 4200, "operatingProfit": -180 },
+        { "year": "2022", "revenue": 5100, "operatingProfit": -50 },
+        { "year": "2023", "revenue": 5800, "operatingProfit": 120 },
+        { "year": "2024", "revenue": 6500, "operatingProfit": 350 },
+        { "year": "2025", "revenue": 7200, "operatingProfit": 480 }
+      ],
+      "summary": "Mercari는 2023년 흑자 전환에 성공했으며, Merpay 결제 서비스와 광고 사업이 수익 성장을 견인하고 있습니다."
+    },
+    "culture": {
+      "positive": [
+        "영어가 공용어로 사용됨",
+        "외국인 직원 비율 30% 이상",
+        "완전 원격 근무 가능",
+        "수평적 조직 문화",
+        "다양성·포용성(D&I) 정책 우수"
+      ],
+      "negative": [
+        "빠른 성장으로 인한 프로세스 미비",
+        "일부 팀에서 업무 강도 높음",
+        "스타트업 특유의 불확실성"
+      ],
+      "aiSummary": "Mercari는 일본 기업 중 외국인 친화도가 가장 높은 기업 중 하나입니다. Silicon Valley 스타일의 문화와 일본 시장 이해를 결합한 독특한 환경을 제공합니다."
+    },
+    "hiring": {
+      "techStack": ["Go", "Python", "React", "TypeScript", "Kubernetes", "GCP", "Microservices"],
+      "benefits": [
+        "완전 원격 근무",
+        "무제한 연차",
+        "주식 옵션 (RSU)",
+        "영어 학습 지원",
+        "비자 스폰서십 제공"
+      ],
+      "foreignHiring": true,
+      "averageSalary": "연 700만~1,200만 엔 (시니어 기준)"
+    },
+    "news": [
+      {
+        "id": "1",
+        "date": "2026-06-18",
+        "title": "Mercari, AI 추천 시스템 v3.0 출시",
+        "summary": "개인화 AI 추천 엔진을 도입하여 거래 전환율 15% 향상을 달성했습니다."
+      },
+      {
+        "id": "2",
+        "date": "2026-06-10",
+        "title": "Merpay 결제 이용자 3,000만 명 돌파",
+        "summary": "Mercari의 핀테크 서비스 Merpay가 누적 이용자 3,000만 명을 돌파했습니다."
+      }
+    ],
+    "swot": {
+      "strength": ["일본 C2C 시장 1위", "강력한 브랜드", "핀테크(Merpay) 성장", "외국인 친화 문화"],
+      "weakness": ["수익성 아직 개선 중", "해외 확장 제한적", "경쟁 플랫폼 증가"],
+      "opportunity": ["B2C 확장 (Mercari Shops)", "AI 기반 개인화", "핀테크 서비스 확대"],
+      "threat": ["Amazon·Rakuma 경쟁", "규제 변화", "인력 경쟁 심화"]
+    },
+    "recommendation": {
+      "aiOpinion": "외국인 개발자에게 Mercari는 일본에서 가장 추천할 만한 기업 중 하나입니다. 영어 사용, 원격 근무, 비자 지원 등 모든 면에서 외국인 친화적입니다.",
+      "recommended": true,
+      "strategy": [
+        "영어로 이력서 및 포트폴리오 작성",
+        "Mercari Tech Blog 및 GitHub OSS 기여",
+        "Platform 또는 Payment 팀 지원 추천",
+        "일본어 없이도 지원 가능하나 N3 이상 권장"
+      ]
+    }
+  },
+  "rakuten": {
+    "slug": "rakuten",
+    "companyName": "Rakuten Group, Inc.",
+    "companyNameJa": "楽天グループ株式会社",
+    "generatedAt": "2026-06-27",
+    "score": 76,
+    "foreignerFriendliness": 3,
+    "blackCompanyRisk": "medium",
+    "executiveSummary": "Rakuten은 일본 최대 EC 플랫폼을 운영하는 종합 인터넷 기업입니다. 영어 공용어 정책(Rakuten English)을 도입했으나, 실제 외국인 친화도는 부서별로 차이가 큽니다. Rakuten Mobile 등 신사업 투자로 성장 잠재력은 높으나, 일부 부서에서 업무 강도 이슈가 보고됩니다.",
+    "company": {
+      "founded": "1997년",
+      "headquarters": "도쿄 세타가야구",
+      "employees": "약 28,000명",
+      "industry": "E-Commerce / Fintech / Telecom",
+      "description": "Rakuten은 EC, 핀테ch, 모바일, 여행, 스포츠 등 다양한 사업을 영위하는 일본 대표 인터넷 기업입니다. 'Innovation'을 핵심 가치로 내세우며 글로벌 확장을 추진 중입니다.",
+      "website": "https://global.rakuten.com"
+    },
+    "finance": {
+      "currency": "JPY (억 엔)",
+      "data": [
+        { "year": "2021", "revenue": 168000, "operatingProfit": 4200 },
+        { "year": "2022", "revenue": 195000, "operatingProfit": 3800 },
+        { "year": "2023", "revenue": 210000, "operatingProfit": 2100 },
+        { "year": "2024", "revenue": 225000, "operatingProfit": 3500 },
+        { "year": "2025", "revenue": 238000, "operatingProfit": 4800 }
+      ],
+      "summary": "매출은 꾸준히 성장하고 있으나, Rakuten Mobile 투자로 인해 수익성 변동성이 큽니다. 2025년 모바일 부문 손익 개선 기대."
+    },
+    "culture": {
+      "positive": ["영어 공용어 정책", "다양한 사업 기회", "글로벌 인재 채용", "스포츠·이벤트 등 복지"],
+      "negative": ["부서별 업무 강도 편차 큼", "Rakuten Mobile 관련 불확실성", "일부 블랙기업 리뷰 존재", "의사결정 구조 복잡"],
+      "aiSummary": "Rakuten은 'English-first' 정책으로 유명하지만, 실제 문화는 부서마다 상이합니다. EC·Fintech 부서는 비교적 양호하나, Mobile 부서는 업무 강도가 높다는 평가가 있습니다."
+    },
+    "hiring": {
+      "techStack": ["Java", "Python", "React", "Kubernetes", "AWS", "Spark", "Microservices"],
+      "benefits": ["Rakuten Super Points", "社員食堂", "スポーツジム", "English Training", "Stock Options"],
+      "foreignHiring": true,
+      "averageSalary": "연 600만~900만 엔"
+    },
+    "news": [
+      {
+        "id": "1",
+        "date": "2026-06-15",
+        "title": "Rakuten Mobile, 5G 가입자 1,000만 명 돌파",
+        "summary": "Rakuten Mobile이 5G 가입자 1,000만 명을 돌파하며 일본 통신 4강 체제를 공고히 했습니다."
+      }
+    ],
+    "swot": {
+      "strength": ["일본 EC 1위", "Rakuten Pay 생태계", "English-first 정책", "다양한 사업 포트폴리오"],
+      "weakness": ["Mobile 사업 적자", "조직 복잡성", "부서별 문화 편차"],
+      "opportunity": ["Mobile 흑자 전환", "AI·핀테크 확장", "동남아 시장"],
+      "threat": ["Amazon·PayPay 경쟁", "통신 규제", "인력 이탈"]
+    },
+    "recommendation": {
+      "aiOpinion": "Rakuten은 EC·Fintech 부서 지원을 추천합니다. Mobile 부서는 성장 잠재력이 있으나 업무 강도를 사전에 확인하세요. 영어 사용은 가능하나 일본어 N2 이상 권장.",
+      "recommended": true,
+      "strategy": [
+        "EC Platform 또는 FinTech 부서 우선 지원",
+        "Glassdoor·OpenWork에서 부서별 리뷰 확인",
+        "Rakuten Tech Conference 참석으로 네트워킹",
+        "일본어 N2 취득 강력 권장"
+      ]
+    }
+  },
+  "line-yahoo": {
+    "slug": "line-yahoo",
+    "companyName": "LY Corporation",
+    "companyNameJa": "LINEヤフー株式会社",
+    "generatedAt": "2026-06-27",
+    "score": 79,
+    "foreignerFriendliness": 4,
+    "blackCompanyRisk": "low",
+    "executiveSummary": "LY Corporation은 LINE과 Yahoo! Japan이 합병하여 탄생한 일본 최대 인터넷 기업 중 하나입니다. LINE 메신저, Yahoo! Japan 포털, PayPay 결제 등 일본 일상에 깊이 통합된 서비스를 운영합니다. 소프트뱅크·NAVER 지분 구조 아래 안정적이면서도 혁신적인 IT 환경을 제공합니다.",
+    "company": {
+      "founded": "2023년 (LINE + Yahoo Japan 합병)",
+      "headquarters": "도쿄 치요다구",
+      "employees": "약 10,000명",
+      "industry": "IT / Messenger / Portal / Fintech",
+      "description": "LY Corporation은 LINE(메신저), Yahoo! Japan(포털), PayPay(결제), LINE MAN(배달) 등 일본인의 디지털 라이프를 지원하는 종합 IT 플랫폼 기업입니다.",
+      "website": "https://www.lycorp.co.jp"
+    },
+    "finance": {
+      "currency": "JPY (억 엔)",
+      "data": [
+        { "year": "2021", "revenue": 18500, "operatingProfit": 3200 },
+        { "year": "2022", "revenue": 19200, "operatingProfit": 3500 },
+        { "year": "2023", "revenue": 21000, "operatingProfit": 3800 },
+        { "year": "2024", "revenue": 22800, "operatingProfit": 4100 },
+        { "year": "2025", "revenue": 24500, "operatingProfit": 4500 }
+      ],
+      "summary": "광고, PayPay 수수료, LINE 프리미엄 등이 수익원. 꾸준한 성장세를 유지하고 있습니다."
+    },
+    "culture": {
+      "positive": ["LINE의 스타트업 DNA", "PayPay의 빠른 성장 문화", "외국인 엔지니어 적극 채용", "최신 기술 스택 사용"],
+      "negative": ["합병 후 조직 통합 이슈", "LINE vs Yahoo 문화 차이", "의사결정 구조 복잡 (SoftBank/NAVER)"],
+      "aiSummary": "LY Corporation은 LINE의 혁신 문화와 Yahoo의 안정성이 공존하는 독특한 환경입니다. PayPay 팀은 특히 외국인 친화적이며 빠른 성장 문화를 가지고 있습니다."
+    },
+    "hiring": {
+      "techStack": ["Java", "Kotlin", "Swift", "React", "TypeScript", "Go", "Kubernetes", "GCP"],
+      "benefits": ["PayPay 포인트", "LINE 스탬프", "フレックスタイム", "リモートワーク", "Visa Sponsorship"],
+      "foreignHiring": true,
+      "averageSalary": "연 650만~1,000만 엔"
+    },
+    "news": [
+      {
+        "id": "1",
+        "date": "2026-06-22",
+        "title": "LY Corporation, AI 챗봇 'LINE AI' 정식 출시",
+        "summary": "LINE 메신저에 통합 AI 어시스턴트를 출시하여 9,500만 MAU에게 서비스를 제공합니다."
+      },
+      {
+        "id": "2",
+        "date": "2026-06-08",
+        "title": "PayPay, QR 결제 시장 점유율 50% 돌파",
+        "summary": "PayPay가 일본 QR 코드 결제 시장에서 점유율 50%를 돌파하며 압도적 1위를 기록했습니다."
+      }
+    ],
+    "swot": {
+      "strength": ["LINE 9,500만 MAU", "PayPay 결제 생태계", "SoftBank/NAVER 지원", "다양한 서비스 포트폴리오"],
+      "weakness": ["합병 통합 리스크", "Yahoo 브랜드 노후화", "해외 확장 제한"],
+      "opportunity": ["AI 통합 서비스", "PayPay 금융 확장", "LINE MAN 배달 시장"],
+      "threat": ["Apple/Google 메신저 경쟁", "규제 강화", "개인정보 이슈"]
+    },
+    "recommendation": {
+      "aiOpinion": "PayPay 또는 LINE AI 팀 지원을 추천합니다. 외국인 친화적이며 최신 기술 스택을 사용합니다. 합병 통합 과정에서의 불확실성은 있으나, 전반적으로 양호한 선택지입니다.",
+      "recommended": true,
+      "strategy": [
+        "PayPay Backend 또는 LINE AI 팀 우선 지원",
+        "Kotlin/Swift 모바일 경험 강조",
+        "LINE Developer Day 참석",
+        "일본어 N3 이상 권장 (PayPay는 영어 가능)"
+      ]
+    }
+  }
+}
